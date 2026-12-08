@@ -1,4 +1,4 @@
-<!-- Autor: Jordana Moreira Lopes -->
+# Autor: Jordana Moreira Lopes
 # API REST de Gerenciamento de Biblioteca
 
 API desenvolvida em **Python**, **Flask** e **SQLite**, com modularização em **Blueprints**, autenticação via **JWT** (`Flask-JWT-Extended`), hash de senhas (`Werkzeug`) e controle de acesso por perfil (`usuario` e `administrador`).
